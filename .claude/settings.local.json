@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/Users/locutus/.virtualenvs/letterpress-gen/bin/python main.py ttf-test/Typographica-Blp5.ttf output/test.stl --chars \"ABC\")"
+    ]
+  }
+}

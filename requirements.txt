@@ -1,0 +1,5 @@
+fonttools
+mapbox-earcut
+numpy
+shapely
+trimesh
